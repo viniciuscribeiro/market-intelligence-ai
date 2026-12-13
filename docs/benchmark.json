@@ -1,0 +1,7 @@
+{
+  "scope": "local TestClient, 192 synthetic rows, 100 search requests, no network",
+  "python": "3.12.10",
+  "median_ms": 15.376750000541506,
+  "p95_ms": 16.930900001170812,
+  "requests_per_second": 64.02734428563532
+}

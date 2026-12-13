@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    ports: ["127.0.0.1:8105:8000"]
+    environment:
+      API_KEY: ${API_KEY:-}
+      DATABASE_PATH: /app/data/market.db
+    volumes: ["market-data:/app/data"]
+volumes:
+  market-data:

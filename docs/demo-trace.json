@@ -1,0 +1,28 @@
+[
+  {
+    "title": "Inspect persisted synthetic observations",
+    "facts": {
+      "Rows": 192,
+      "Products": 4,
+      "Suppliers": 4,
+      "Source": "synthetic://seed-42/CC0"
+    }
+  },
+  {
+    "title": "Filter robust statistical outliers",
+    "facts": {
+      "Outlier rows": 1,
+      "Product": "Notebook 16 GB 512 SSD",
+      "Price BRL": 9428.02,
+      "Deviation percent": 112.29
+    }
+  },
+  {
+    "title": "Ask the deterministic evidence assistant",
+    "facts": {
+      "Mode": "deterministic evidence assistant",
+      "Answer": "Em 2026-01-12, o menor preço observado para Notebook 16 GB 512 SSD foi R$ 4055.40, de Atlas Supply. Mediana histórica: R$ 4441.12. Comparação limitada à unidade unidade; não é recomendação de compra.",
+      "Sources": "synthetic://seed-42/CC0"
+    }
+  }
+]
